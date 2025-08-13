@@ -1,0 +1,163 @@
+.navbar {
+    flex-shrink: 1;
+    border-right: 0.5px solid #e6e3e3;
+    min-height: 100vh;
+    border-radius: 25px;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0px;
+    z-index: 9999;
+    padding-left: 0px;
+    transition: left 1s;
+    width: 98%;
+}
+.navbar .top {
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    margin-top: 39px;
+    position: relative;
+    width: 100%;
+}
+.navbar .top .logo {
+    font-size: 15px;
+    font-weight: bold;
+    color: #6439ff;
+}
+.navbar .top .closeIcon {
+    font-size: 35px;
+    color: #407bff;
+    position: absolute;
+    right: 10px;
+    top: -26px;
+}
+.navbar .center ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.navbar .center ul li {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    padding: 5px;
+    cursor: pointer;
+}
+.navbar .center ul li:hover {
+    background-color: #fff;
+    border-radius: 15px;
+}
+.navbar .center ul li:hover a {
+    color: #2d3748;
+}
+.navbar .center ul li:hover .icon {
+    border-radius: 12px;
+    background: #407bff;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 3px;
+    color: #fff;
+}
+.navbar .center ul li:active {
+    background-color: #fff;
+    border-radius: 15px;
+}
+.navbar .center ul li:active a {
+    color: #2d3748;
+}
+.navbar .center ul li:active .icon {
+    border-radius: 12px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 3px;
+    color: #fff;
+}
+.navbar .center ul li .icon {
+
+        font-size: 18px;
+        color: #A0AEC0 ;
+        margin-right: 14px ;
+         /* padding: 8.9px; */
+        margin-left: 18px;
+        padding-left: 5px;
+        padding-right: 5px;
+        padding-top: 5px;
+        padding-bottom: 3px;
+        /* background: #fff; */
+        background: transparent ;
+        border-radius: 8px ;
+}
+
+.navbar .center ul li a {
+    text-decoration: none;
+    color: var(--gray-gray-400, #a0aec0);
+    font-family: Nunito;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+}
+.navbar .center ul li h1 {
+    color: var(--gray-gray-700, #2d3748);
+    font-family: Helvetica;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+    padding-left: 15px;
+}
+.middle {
+    margin: 20px;
+}
+.middle .middle_card {
+    text-align: center;
+    background-image: url("../../../public/needBackground.svg");
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 146px;
+    background-size: cover;
+}
+.middle .middle_card .card_text {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 16px;
+}
+.middle .middle_card h1 {
+    color: var(--black-amp-white-white, #fff);
+    font-family: Helvetica;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+}
+.middle .middle_card p {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: var(--black-amp-white-white, #fff);
+    font-family: Helvetica;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+}
+.middle .middle_card .card_button {
+    background-color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+    -o-object-fit: contain;
+    object-fit: contain;
+}
+.middle .middle_card .needicon {
+    text-align: left;
+    padding-bottom: 25px;
+} /*# sourceMappingURL=Navbar.css.map */

@@ -1,0 +1,276 @@
+.store-container {
+    background: #032843;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0px;
+}
+
+.store-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.store-left img {
+    max-width: 473px;
+    max-height: 626px;
+}
+
+.store-right {
+    margin: 30px 30px 30px 30px;
+    display: flex;
+    /* justify-content: center; */
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+.store-right-card {
+    background: #ffffff;
+    box-shadow: -18px 0px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    max-width: 618px;
+    width: 100%;
+}
+.store-log-img {
+    /* text-align: -webkit-center; */
+    display: inline-block;
+    margin: 0 auto;
+}
+.store-log-img h1 {
+    font-family: 'Nunito', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 37px;
+    line-height: 39px;
+    text-align: center;
+    text-transform: capitalize;
+    color: #102048;
+    padding-top: 30px;
+}
+
+.store-log-img p {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 22px;
+
+    align-items: center;
+    text-align: center;
+
+    color: #91919f;
+}
+
+.store-form-main {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+/* #components-form-demo-normal-store .store-form {
+    max-width: 300px;
+}
+
+#components-form-demo-normal-store .store-form-forgot {
+    float: right;
+}
+
+#components-form-demo-normal-store .ant-col-rtl .store-form-forgot {
+    float: left;
+}
+
+#components-form-demo-normal-store .store-form-button {
+    width: 100%;
+} */
+
+.store-form-button {
+    background: #034aff;
+    border-radius: 16px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 22px;
+    align-items: center;
+    text-align: center;
+    color: #fcfcfc;
+    width: 100%;
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.store-form-main .ant-btn {
+    height: auto !important;
+}
+
+.store-form-main .ant-form-item {
+    margin-bottom: 0 !important;
+}
+
+.store-form {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 10px;
+    margin-bottom: 10px;
+}
+
+.store-form input[type='text'] {
+    background: #ffffff;
+    border: 1px solid #f1f1fa;
+    border-radius: 16px;
+    font-size: 16px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.storeform-console {
+    text-align: center;
+}
+
+.storeform-console a {
+    text-decoration: none;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 22px;
+    align-items: center;
+    color: #034aff;
+    cursor: pointer;
+}
+
+.storeform-console p {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 19px;
+    color: #91919f;
+    margin-top: 15px;
+}
+
+.hr {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 1px;
+    background-color: rgba(3, 74, 255, 0.65);
+    margin-left: 30%;
+    margin-right: 30%;
+}
+
+.store-desctitle p {
+    font-family: 'Nunito';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 27px;
+    /* or 119% */
+
+    text-align: center;
+    text-transform: capitalize;
+
+    color: #102048;
+}
+
+.store-description p {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 18px;
+    padding:15px;
+    align-items: center;
+    text-align: center;
+
+    color: #91919f;
+}
+
+.store-right-card {
+    height: 92vh;
+    min-height:555px;
+}
+
+@media only screen and (max-width: 960px) {
+    .store-container {
+        grid-template-columns: 1fr;
+    }
+    .store-left {
+        display: none;
+    }
+
+    .store-desctitle p {
+        font-family: 'Nunito';
+        font-style: normal;
+        font-weight: 700;
+        font-size: 25px;
+        line-height: 27px;
+        text-align: center;
+        text-transform: capitalize;
+        color: #102048;
+    }
+
+    .store-form-main p {
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    .storeform-console p {
+        font-size: 10px;
+        line-height: 14px;
+    }
+
+    /* .continue-button {
+        margin-bottom: 10px;
+        display: contents;
+    }
+
+    .continue-button button {
+        margin-bottom: 10px;
+
+    }
+
+    .store-progressbar-signup {
+        position: absolute;
+        bottom: 5%;
+
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+    } */
+
+    .store-right {
+        justify-content: center;
+        margin: 0px;
+    }
+
+    .store-right-card {
+        background: #ffffff;
+        box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.1);
+        border-radius: 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-bottom: 40px;
+        padding-top: 40px;
+        max-width: 618px;
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .store-form-main {
+        margin-left: 25px;
+        margin-right: 25px;
+    }
+}

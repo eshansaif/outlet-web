@@ -1,0 +1,65 @@
+{
+  "usesTypeScript": false,
+  "usesStyledComponents": false,
+  "usesCssModule": false,
+  "cssPreprocessor": "scss",
+  "testLibrary": "Testing Library",
+  "component": {
+    "default": {
+      "path": "src/components",
+      "withStyle": true,
+      "withTest": true,
+      "withStory": false,
+      "withLazy": false,
+      "extension": "js",
+      "style": "scss",
+      "test": "test",
+      "templates": {
+        "{{name}}.js": {
+          "content": [
+            "import React from 'react';",
+            "",
+            "const {{name}} = (props) => {",
+            "  // Your component code here",
+            "  return (",
+            "    <div>",
+            "      {/* Your component JSX here */}",
+            "    </div>",
+            "  );",
+            "};",
+            "",
+            "{{name}}.defaultProps = {",
+            "  // Define your default props here",
+            "};",
+            "",
+            "export default {{name}};"
+          ]
+        },
+        "{{name}}.scss": {
+          "content": [
+            "// Your SCSS styles here for {{name}}"
+          ]
+        },
+        "{{name}}.test.js": {
+          "content": [
+            "import React from 'react';",
+            "import { render } from '@testing-library/react';",
+            "import {{name}} from './{{name}}';",
+            "",
+            "test('renders {{name}} component', () => {",
+            "  const { getByText } = render(<{{name}} />);",
+            "  // Your testing logic here",
+            "});"
+          ]
+        }
+      }
+    },
+    "page": {
+      "path": "src/pages",
+      "withStyle": false,
+      "withTest": false,
+      "withStory": false,
+      "withLazy": false
+    }
+  }
+}

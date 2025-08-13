@@ -1,0 +1,184 @@
+.sidebar {
+    flex-shrink: 1;
+    border-right: .5px solid #e6e3e3;
+    min-height: 100vh;
+    border-radius: 25px;
+    background: #f8f9fa
+}
+
+.sidebar .top {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px
+}
+
+.sidebar .top .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #6439ff
+}
+
+.sidebar .logoImg {
+    width: 66px;
+    height: 55px;
+    float: left;
+    position: absolute;
+    left: 21px;
+    top: 36px;
+}
+
+.sidebar .center ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center
+}
+
+.sidebar .center ul li {
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    cursor: pointer;
+    color:#A0AEC0;
+}
+
+.sidebar .center ul li:hover,
+.sidebar .center ul li.active {
+    background-color: #fff;
+    border-radius: 15px
+}
+
+.sidebar .center ul li:hover a,
+.sidebar .center ul li.active a {
+    color: #2d3748
+}
+
+.sidebar .center ul li:hover .icon,
+.sidebar .center ul li.active .icon {
+    border-radius: 12px;
+    background: #407bff;
+    color: #fff
+}
+
+.sidebar .center ul li:active {
+    background-color: #fff;
+    border-radius: 15px
+}
+
+.sidebar .center ul li:active a {
+    color: #2d3748
+}
+
+.sidebar .center ul li:active .icon {
+    border-radius: 12px;
+    color: #fff
+}
+
+.sidebar .center ul li .icon {
+    font-size: 18px;
+    /* color: #407bff; */
+    color:#A0AEC0;
+    /* margin-right: 23px; */
+    margin-left: 12px;
+    /* background: #fff; */
+    border-radius: 12px
+}
+
+.sidebar .center ul li a {
+    text-decoration: none;
+    color: var(--gray-gray-400, #A0AEC0);
+    font-family: Nunito;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%
+}
+
+.sidebar .center ul li h1 {
+    color: var(--gray-gray-700, #2D3748);
+    font-family: Helvetica;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+    padding-left: 35px
+}
+
+.middle {
+    margin: 20px
+}
+
+.middle .middle_card {
+    text-align: center;
+    background-image: url("../../../public/needBackground.svg");
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 146px;
+    background-size: cover;
+    width: 245px
+}
+
+.middle .middle_card .card_text {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 16px
+}
+
+.middle .middle_card h1 {
+    color: var(--black-amp-white-white, #FFF);
+    font-family: Helvetica;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700
+}
+
+.middle .middle_card p {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: var(--black-amp-white-white, #FFF);
+    font-family: Helvetica;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400
+}
+
+.middle .middle_card .card_button {
+    background-color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+    -o-object-fit: contain;
+    object-fit: contain
+}
+
+.middle .middle_card .needicon {
+    text-align: left;
+    padding-bottom: 25px
+}
+
+@media(max-width: 767px) {
+    .sidebar {
+        display: none
+    }
+}
+
+@media(max-width: 1280) {
+    .sidebar {
+        padding: 20px
+    }
+
+    .top img {
+        display: hidden
+    }
+
+    .needicon {
+        display: hidden
+    }
+}
+
+/*# sourceMappingURL=index.css.map */

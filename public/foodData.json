@@ -1,0 +1,159 @@
+[
+  {
+    "id": 1,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/kKRbPwK/food1.png",
+    "price": "19000",
+    "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD ",
+    "quantity" : 1
+},
+  {
+    "id": 2,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+    "price": "15000",
+    "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD",
+    "quantity" : 1
+  },
+  {
+    "id": 3,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake ",
+    "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+    "price": "18000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored.",
+    "quantity" : 1
+  },
+  {
+    "id": 4,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RP8qZV4/dragonfly-g2-1-500x500.jpg",
+    "price": "100000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored.",
+    "quantity" : 1
+  },
+  {
+    "id": 5,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+    "price": "1000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored. ",
+    "quantity" : 1
+  },
+  {
+    "id": 6,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/kKRbPwK/food1.png",
+    "price": "1000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored.",
+    "quantity" : 1
+  },
+  {
+    "id": 7,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+    "price": "2000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored.",
+    "quantity" : 1
+
+  },
+  {
+    "id": 8,  
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/kKRbPwK/food1.png",
+    "price": "1000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored.",
+    "quantity" : 1
+  },
+
+  {
+    "id": 9,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+    "price": "15000",
+    "product_details": "Caramel Frappuccino Chocolate cake with the most testy coffee flavored.",
+    "quantity" : 1
+  },
+  {
+    "id": 10,
+    "category_id": 2,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/6N29brc/Rectangle-265-1.png",
+    "price": "17000",
+    "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD ",
+    "quantity" : 1
+},
+{
+  "id": 11,
+  "category_id": 2,
+  "product_name": "Caramel Frappuccino Chocolate cake",
+  "product_img": "https://i.ibb.co/RH3bLHR/1.png",
+  "price": "1500",
+  "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD ",
+  "quantity" : 1
+},
+{
+  "id": 12,
+  "category_id": 2,
+  "product_name": "Caramel Frappuccino Chocolate cake",
+  "product_img": "https://i.ibb.co/6N29brc/Rectangle-265-1.png",
+  "price": "1600",
+  "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD ",
+  "quantity" : 1
+},
+  {
+    "id": 13,
+    "category_id": 2,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RH3bLHR/1.png",
+    "price": "1200",
+    "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD",
+    "quantity" : 1
+  },
+  {
+    "id": 14,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+    "price": "120000",
+    "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD",
+    "quantity" : 1
+  },
+  {
+    "id": 15,
+    "category_id": 1,
+    "product_name": "Caramel Frappuccino Chocolate cake",
+    "product_img": "https://i.ibb.co/6N29brc/Rectangle-265-1.png",
+    "price": "1600",
+    "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD ",
+    "quantity" : 1
+  },
+    {
+      "id": 16,
+      "category_id": 1,
+      "product_name": "Caramel Frappuccino Chocolate cake",
+      "product_img": "https://i.ibb.co/RH3bLHR/1.png",
+      "price": "1200",
+      "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD",
+      "quantity" : 1
+    },
+    {
+      "id": 17,
+      "category_id": 1,
+      "product_name": "Caramel Frappuccino Chocolate cake",
+      "product_img": "https://i.ibb.co/RynG5Xp/food3.png",
+      "price": "120000",
+      "product_details": "Apple M2 Chip 13.6-Inch Liquid Retina Display 8GB RAM 256GB SSD",
+      "quantity" : 1
+    }
+  
+
+]

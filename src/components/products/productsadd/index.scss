@@ -1,0 +1,110 @@
+.addproductsList-container {
+
+    .addproductsList-header {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        flex-direction: row;
+
+        .addproductsList-header-left {
+
+            span {
+                color: #A0AEC0;
+                font-family: 'Nunito', sans-serif;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 150%;
+            }
+
+            p {
+                color: #2D3748;
+                font-family: 'Nunito', sans-serif;
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 140%;
+                /* 19.6px */
+            }
+        }
+
+        .addproductsList-header-right {
+            Button {
+                color: #FFF;
+                font-family: 'Nunito', sans-serif;
+                font-size: 11px;
+                font-style: normal;
+                font-weight: 700;
+                // line-height: 150%;
+
+            }
+        }
+
+    }
+
+    .addProduct-from {
+        border-radius: 12px;
+        background: #F3F6FD;
+        box-shadow: 0px 0px 4px 0px rgba(16, 32, 72, 0.20);
+        padding: 30px;
+
+        .addProduct-from-row1 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-gap: 10px;
+            margin-bottom: 25px;
+
+        }
+
+        .addProduct-from-row2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-gap: 10px;
+            margin-bottom: 25px;
+
+        }
+
+        .addProduct-from-row3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-gap: 10px;
+            margin-bottom: 25px;
+
+        }
+
+        .addProduct-from-row4 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-gap: 10px;
+            margin-bottom: 25px;
+
+        }
+
+        .submit-button {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .css-1jy569b-MuiFormLabel-root-MuiInputLabel-root.Mui-focused {
+            color: #102048 !important;
+
+            font-size: 15px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+        }
+
+        .css-9ddj71-MuiInputBase-root-MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+            border-radius: 10px !important;
+            border: 1px solid #C1CFEF !important;
+        }
+
+        .css-dpjnhs-MuiInputBase-root-MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+            border-radius: 10px !important;
+            border: 1px solid #C1CFEF !important;
+        }
+
+    }
+
+
+}
